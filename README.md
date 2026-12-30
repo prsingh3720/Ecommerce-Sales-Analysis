@@ -1,8 +1,9 @@
 # E-Commerce Sales Analysis
 
-Product and customer analysis of 1,000,000 rows using SQL (SQLite) and Excel.
+Product and customer analysis of 1,000,000 rows using SQL (SQLite), Power BI and Excel.
 
 ## Files
+- `Ecommerce Sales Dashboard.pbix`: Power BI dashboard
 - `ecommerce_queries.sql`: SQL queries used for the analysis
 - `ecommerce_charts.xlsx`: charts made from the query results
 
@@ -25,4 +26,4 @@ Product and customer analysis of 1,000,000 rows using SQL (SQLite) and Excel.
 - The very even numbers suggest the data may be synthetic.
 
 ## Tools
-SQLite (DB Browser), Microsoft Excel
+SQLite (DB Browser), Power BI, Microsoft Excel
