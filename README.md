@@ -6,7 +6,11 @@ Product and customer analysis of 1,000,000 rows using SQL (SQLite), Power BI and
 - `Ecommerce Sales Dashboard.pbix`: Power BI dashboard
 - `ecommerce_queries.sql`: SQL queries used for the analysis
 - `ecommerce_charts.xlsx`: charts made from the query results
-
+  
+## Data Cleaning
+- No duplicate rows (1,000,000 distinct rows)
+- No blank cells in any column
+  
 ## Key Insights
 - Rows are spread almost equally across 5 categories (about 200,000 each)
 - Average price (about 1,003 to 1,007) and discount (about 12.5) are similar in all categories
